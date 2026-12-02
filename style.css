@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff8ed;
+    color: #493b36;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #276b70;
+    color: white;
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logotipo {
+    font-size: 20px;
+    color: #ffe5bd;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-btn {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-btn:hover {
+    color: #f4c9a5;
+}
+
+/* APRESENTAÇÃO */
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #f5e4d3;
+}
+
+.hero h2 {
+    color: #276b70;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    color: #68544a;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: #c46d76;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+.cta-btn:hover {
+    background-color: #a95060;
+}
+/* CARDÁPIO */
+.menu-section {
+    padding: 35px 10%;
+}
+.section-title {
+    color: #276b70;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+.cards-grid {
+    display: flex;
+    gap: 18px;
+}
+.cake-card {
+    background-color: #f4d5c5;
+    padding: 22px;
+    border-radius: 15px;
+    width: 33.3%;
+    border-bottom: 5px solid #c46d76;
+}
+.cake-card h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+    color: #70434a;
+}
+.cake-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.price {
+    color: #276b70;
+    font-weight: bold;
+    font-size: 17px;
+}
+/* ENCOMENDA */
+.order-section {
+    padding: 25px 10% 40px;
+}
+.order-form {
+    background-color: white;
+    border: 2px solid #e9c4b5;
+    border-radius: 15px;
+    padding: 20px;
+    width: 50%;
+}
+.order-form p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.order-form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #70434a;
+}
+.order-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c98c8c;
+    border-radius: 7px;
+    margin-bottom: 12px;
+}
+.order-form button {
+    background-color: #c46d76;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.order-form button:hover {
+    background-color: #a95060;
+}
+/* RODAPÉ */
+footer {
+    background-color: #276b70;
+    color: #fff8ed;
+    padding: 22px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
